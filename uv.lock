@@ -408,7 +408,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "python-sbb-polarion", git = "https://github.com/SchweizerischeBundesbahnen/python-sbb-polarion?tag=v5.2.3" },
+    { name = "python-sbb-polarion", git = "https://github.com/SchweizerischeBundesbahnen/python-sbb-polarion?tag=v6.0.1" },
     { name = "ruff", specifier = "==0.17.6" },
     { name = "testcontainers", specifier = ">=4.13.3" },
     { name = "tox", specifier = ">=4,<5" },
@@ -531,8 +531,8 @@ wheels = [
 
 [[package]]
 name = "python-sbb-polarion"
-version = "5.2.3"
-source = { git = "https://github.com/SchweizerischeBundesbahnen/python-sbb-polarion?tag=v5.2.3#0114fb82808a53f4194fb11ff04c3ad15dda179a" }
+version = "6.0.1"
+source = { git = "https://github.com/SchweizerischeBundesbahnen/python-sbb-polarion?tag=v6.0.1#3155692d869b7db2b461b4cab2bbab6abbb7e5d8" }
 dependencies = [
     { name = "docker" },
     { name = "ldap3" },
